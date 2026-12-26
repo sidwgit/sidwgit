@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="assets/banner.jpg" alt="banner" width="100%" />
+<img width="735" height="536" alt="☾" src="https://github.com/user-attachments/assets/e2e09bf0-10c3-4f79-8fc1-1c1319a222fb" />
+
 
 # 👋 Hey, I'm Siddu
 
